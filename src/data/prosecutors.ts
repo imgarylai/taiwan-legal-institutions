@@ -65,4 +65,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.mlc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣臺中地方檢察署",
+    aliases: ["中檢", "臺中地檢署", "臺中地檢", "臺中地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "403601臺中市西區自由路1段91號",
+    phone: "(04)2223-2311",
+    source: "https://www.tcc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
