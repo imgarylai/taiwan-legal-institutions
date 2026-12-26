@@ -115,4 +115,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.cyc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣臺南地方檢察署",
+    aliases: ["南檢", "臺南地檢署", "臺南地檢", "臺南地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "708203臺南市安平區健康路三段310號",
+    phone: "(06)295-9731",
+    source: "https://www.tnc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
