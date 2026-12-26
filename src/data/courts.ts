@@ -145,4 +145,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院",
   },
+  {
+    name: "臺灣新竹地方法院新竹簡易庭",
+    aliases: ["新竹簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "302050新竹縣竹北市興隆路2段265號",
+    phone: "(03)658-6123",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
