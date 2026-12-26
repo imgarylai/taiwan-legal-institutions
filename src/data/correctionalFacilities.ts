@@ -208,4 +208,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.tuv.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署東成監獄",
+    address: "954201臺東縣卑南鄉美農村18鄰班鳩1號",
+    phone: "(089)570747",
+    source: "https://www.dcv.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
