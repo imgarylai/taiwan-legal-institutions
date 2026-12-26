@@ -21,4 +21,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院",
   },
+  {
+    name: "臺灣臺北地方法院臺北簡易庭",
+    aliases: ["臺北簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "100006臺北市中正區重慶南路1段126巷1號",
+    phone: "(02)2314-3050",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
