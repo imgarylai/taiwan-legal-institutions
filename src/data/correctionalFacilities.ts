@@ -187,4 +187,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.kmp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署八德外役監獄",
+    address: "334008桃園市八德區懷德街100號",
+    phone: "(03)3299115",
+    source: "https://www.bdo.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
