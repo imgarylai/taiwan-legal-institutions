@@ -110,4 +110,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.ksp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署高雄第二監獄",
+    address: "824004高雄市燕巢區正德新村一號",
+    phone: "(07)6152646",
+    source: "https://www.ksd.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
