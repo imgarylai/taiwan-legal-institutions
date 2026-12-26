@@ -31,4 +31,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣臺北地方法院新店簡易庭",
+    aliases: ["新店簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "231204新北市新店區中興路1段248號",
+    phone: "(02)8919-3866",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
