@@ -749,4 +749,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "最高法院",
   },
+  {
+    name: "臺北高等行政法院",
+    aliases: ["北高行"],
+    kind: "court",
+    level: 2,
+    address: "111044臺北市士林區福國路101號",
+    phone: "(02)2833-3822",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
