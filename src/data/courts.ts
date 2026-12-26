@@ -93,4 +93,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣新北地方法院三重簡易庭",
+    aliases: ["三重簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "241040新北市三重區重新路3段145號",
+    phone: "(02)2971-0166",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
