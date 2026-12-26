@@ -55,4 +55,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.scc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣苗栗地方檢察署",
+    aliases: ["苗檢", "苗栗地檢署", "苗栗地檢", "苗栗地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "360012苗栗市中正路1149號",
+    phone: "(037)353410",
+    source: "https://www.mlc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
