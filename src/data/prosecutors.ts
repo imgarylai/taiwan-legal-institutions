@@ -45,4 +45,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.tyc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣新竹地方檢察署",
+    aliases: ["竹檢", "新竹地檢署", "新竹地檢", "新竹地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "302050新竹縣竹北市興隆路2段161號",
+    phone: "(03)6677999",
+    source: "https://www.scc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
