@@ -285,4 +285,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.kmh.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣高等檢察署智慧財產檢察分署",
+    aliases: ["智財檢察分署", "智財分檢"],
+    kind: "prosecutors",
+    level: 2,
+    address: "100006臺北市中正區博愛路164號5樓",
+    phone: "(02)2371-3261",
+    source: "https://www.thip.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
