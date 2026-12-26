@@ -33,4 +33,14 @@ export const arbitration: readonly Institution[] = [
     source: "https://www.cciaa.org.tw/",
     checkedOn: "2026-12-26",
   },
+  // The site did not answer and has no 2026 copy: address and telephone are from its copy of 2024-04-15.
+  {
+    name: "中華不動產仲裁協會",
+    aliases: [],
+    kind: "arbitration",
+    address: "104臺北市中山區松江路152號13樓",
+    phone: "(02)2729-7171",
+    source: "http://www.creaa-wks.org.tw/homeweb/index.php",
+    checkedOn: "2026-12-26",
+  },
 ];
