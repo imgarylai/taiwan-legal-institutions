@@ -159,4 +159,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.ilp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署基隆監獄",
+    address: "201005基隆市信義區東光路199號",
+    phone: "(02)2465-1146",
+    source: "https://www.klp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
