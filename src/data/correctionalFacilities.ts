@@ -173,4 +173,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.php.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署綠島監獄",
+    address: "951202臺東縣綠島鄉中寮村192號",
+    phone: "(089)672502",
+    source: "https://www.gip.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
