@@ -88,4 +88,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.tnp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署臺南第二監獄",
+    address: "734005臺南市六甲區甲東里曾文街161號",
+    phone: "(06)6987797",
+    source: "https://www.tn2p.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
