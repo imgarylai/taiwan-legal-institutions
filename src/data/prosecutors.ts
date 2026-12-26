@@ -195,4 +195,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.klc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣澎湖地方檢察署",
+    aliases: ["澎檢", "澎湖地檢署", "澎湖地檢", "澎湖地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "澎湖縣馬公市西文里西文澳309號",
+    phone: "(06)921-1699",
+    source: "https://www.phc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
