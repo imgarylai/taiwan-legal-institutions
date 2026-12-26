@@ -423,4 +423,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院高雄分院",
   },
+  {
+    name: "臺灣高雄地方法院高雄簡易庭",
+    aliases: ["高雄簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "801201高雄市前金區河東路188號",
+    phone: "(07)216-1225",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
