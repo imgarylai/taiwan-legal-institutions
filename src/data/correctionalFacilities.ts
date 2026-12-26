@@ -124,4 +124,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.ksw.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署屏東監獄",
+    address: "911162屏東縣竹田鄉永豐村7鄰義永路12號",
+    phone: "(08)7785438",
+    source: "https://www.ptp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
