@@ -236,4 +236,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.scd.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署苗栗看守所",
+    address: "360023苗栗縣苗栗市南勢里20鄰南勢100號",
+    phone: "(037)361510",
+    source: "https://www.mld.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
