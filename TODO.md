@@ -17,9 +17,3 @@
 常見字別與案號解析，只依官方文件。
 
 **完成條件：** 每個字別都附出自的官方文件，有 `source` 與 `checkedOn`；解析有接受與拒絕的測試；只匯入機關清單的人不會帶到字別（`scripts/check-tree-shaking.mjs`）。
-
-## e. 發佈 1.0.0（進行中）
-
-擁有者決定不等 b，先發佈，之後的更正發新版。semantic-release 與 `release.yml` 已設定好，剩下：手動發佈 `0.0.0` 佔位版（套件要先存在，npm 才能設 trusted publisher）；在 npmjs.com 的套件設定新增 GitHub Actions trusted publisher（`imgarylai/taiwan-legal-institutions`、`release.yml`，允許 `npm publish`）；推送 `main`。
-
-**完成條件：** `npm view taiwan-legal-institutions version` 顯示 `1.0.0`，repo 裡沒有 npm token。完成後刪除本項。
