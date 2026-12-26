@@ -412,4 +412,15 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣高雄地方法院",
+    aliases: ["雄院", "高雄地院", "高雄地方法院"],
+    kind: "court",
+    level: 1,
+    address: "801201高雄市前金區河東路188號",
+    phone: "(07)216-1418",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "臺灣高等法院高雄分院",
+  },
 ];
