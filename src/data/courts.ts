@@ -799,4 +799,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "最高行政法院",
+    aliases: ["最高行"],
+    kind: "court",
+    level: 3,
+    address: "100006臺北市中正區重慶南路1段126巷1號",
+    phone: "(02)2311-3691",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
