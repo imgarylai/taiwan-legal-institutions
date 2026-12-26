@@ -222,4 +222,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.tpd.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署臺北女子看守所",
+    address: "新北市土城區青雲路33號",
+    phone: "(02)22748959",
+    source: "https://www.sld.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
