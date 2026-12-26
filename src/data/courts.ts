@@ -124,4 +124,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣桃園地方法院中壢簡易庭",
+    aliases: ["中壢簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "320028桃園市中壢區中華路2段388號",
+    phone: "(03)339-6100",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
