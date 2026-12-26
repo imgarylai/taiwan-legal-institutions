@@ -245,4 +245,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.tch.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣高等檢察署臺南檢察分署",
+    aliases: ["臺南高分檢", "南高分檢"],
+    kind: "prosecutors",
+    level: 2,
+    address: "700201臺南市中西區中山路170號",
+    phone: "(06)2282111",
+    source: "https://www.tnh.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
