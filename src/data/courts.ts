@@ -759,4 +759,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺中高等行政法院",
+    aliases: ["中高行"],
+    kind: "court",
+    level: 2,
+    address: "402201臺中市南區五權南路99號",
+    phone: "(04)2260-0800",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
