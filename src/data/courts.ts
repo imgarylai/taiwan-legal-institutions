@@ -599,4 +599,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院",
   },
+  {
+    name: "臺灣基隆地方法院基隆簡易庭",
+    aliases: ["基隆簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "201205基隆市東信路176號",
+    phone: "(02)2465-2171",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
