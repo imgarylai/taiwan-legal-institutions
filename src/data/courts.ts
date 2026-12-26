@@ -536,4 +536,15 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣花蓮地方法院",
+    aliases: ["花院", "花蓮地院", "花蓮地方法院"],
+    kind: "court",
+    level: 1,
+    address: "970019花蓮縣花蓮市府前路15號",
+    phone: "(03)822-5144",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "臺灣高等法院花蓮分院",
+  },
 ];
