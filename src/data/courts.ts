@@ -526,4 +526,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院花蓮分院",
   },
+  {
+    name: "臺灣臺東地方法院臺東簡易庭",
+    aliases: ["臺東簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "950206臺東縣臺東市博愛路128號",
+    phone: "(089)310-130",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
