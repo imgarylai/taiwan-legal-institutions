@@ -673,4 +673,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院高雄分院",
   },
+  {
+    name: "懲戒法院",
+    aliases: [],
+    kind: "court",
+    level: 1,
+    address: "100203臺北市中正區重慶南路1段124號3樓",
+    phone: "(02)2311-1639",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
