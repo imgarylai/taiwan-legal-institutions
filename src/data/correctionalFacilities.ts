@@ -81,4 +81,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.cyp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署臺南監獄",
+    address: "711208臺南市歸仁區武東里明德新村1號",
+    phone: "(06)2781116",
+    source: "https://www.tnp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
