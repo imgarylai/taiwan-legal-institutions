@@ -7,5 +7,18 @@ import type { Institution } from "../types";
 // `appealsTo` is where an appeal from here usually goes, only where the court and its area leave
 // one answer. An appeal from a summary court stays in its district court, so it names no court.
 
+const courtPage = "https://www.judicial.gov.tw/tw/np-1889-1.html";
+
 export const courts: readonly Institution[] = [
+  {
+    name: "臺灣臺北地方法院",
+    aliases: ["北院", "臺北地院", "臺北地方法院"],
+    kind: "court",
+    level: 1,
+    address: "100206臺北市中正區博愛路131號",
+    phone: "(02)2314-6871",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "臺灣高等法院",
+  },
 ];
