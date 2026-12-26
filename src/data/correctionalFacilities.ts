@@ -285,4 +285,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.ptd.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署花蓮看守所",
+    address: "970018花蓮縣花蓮市美崙日新崗1號",
+    phone: "(03)8227252",
+    source: "https://www.hld.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
