@@ -194,4 +194,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.bdo.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署武陵外役監獄",
+    address: "955203臺東縣鹿野鄉瑞豐村永嶺路270號",
+    phone: "(089)581014",
+    source: "https://www.wlp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
