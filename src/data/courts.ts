@@ -809,4 +809,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "憲法法庭",
+    aliases: [],
+    kind: "court",
+    level: 3,
+    address: "100203臺北市中正區重慶南路一段124號",
+    phone: "(02)23618577",
+    source: "https://cons.judicial.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
