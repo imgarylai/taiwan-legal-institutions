@@ -74,4 +74,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.ulp2.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署嘉義監獄",
+    address: "611001嘉義縣鹿草鄉豊稠村維新新村1號",
+    phone: "(05)362-1865",
+    source: "https://www.cyp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
