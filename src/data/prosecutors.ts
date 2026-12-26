@@ -95,4 +95,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.chc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣雲林地方檢察署",
+    aliases: ["雲檢", "雲林地檢署", "雲林地檢", "雲林地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "632201雲林縣虎尾鎮明正路38號",
+    phone: "(05)6334991",
+    source: "https://www.ulc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
