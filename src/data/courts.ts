@@ -464,4 +464,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣橋頭地方法院岡山簡易庭",
+    aliases: ["岡山簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "820211高雄市岡山區岡山南路57號",
+    phone: "(07)6250875",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
