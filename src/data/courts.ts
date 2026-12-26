@@ -41,4 +41,15 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣士林地方法院",
+    aliases: ["士院", "士林地院", "士林地方法院"],
+    kind: "court",
+    level: 1,
+    address: "111035臺北市士林區士東路190號",
+    phone: "(02)2831-2321",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "臺灣高等法院",
+  },
 ];
