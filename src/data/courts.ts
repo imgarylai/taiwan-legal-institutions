@@ -769,4 +769,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "高雄高等行政法院",
+    aliases: ["高高行"],
+    kind: "court",
+    level: 2,
+    address: "811676高雄市楠梓區興楠路180號",
+    phone: "(07)357-3700",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
