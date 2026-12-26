@@ -117,4 +117,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.ksd.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署高雄女子監獄",
+    address: "831202高雄市大寮區淑德新村1號",
+    phone: "(07)792-0586",
+    source: "https://www.ksw.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
