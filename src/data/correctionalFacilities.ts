@@ -60,4 +60,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.chp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署雲林監獄",
+    address: "632205雲林縣虎尾鎮仁愛新村1號",
+    phone: "(05)6339660",
+    source: "https://www.ulp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
