@@ -243,4 +243,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.mld.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署臺中看守所",
+    address: "408286臺中市南屯區培德路11號",
+    phone: "(04)2385-3880",
+    source: "https://www.tcd.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
