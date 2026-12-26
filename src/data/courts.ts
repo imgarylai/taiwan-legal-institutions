@@ -310,4 +310,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院臺南分院",
   },
+  {
+    name: "臺灣雲林地方法院虎尾簡易庭",
+    aliases: ["虎尾簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "632004雲林縣虎尾鎮明正路40巷5號",
+    phone: "(05)633-6511",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
