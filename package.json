@@ -1,7 +1,6 @@
 {
   "name": "taiwan-legal-institutions",
   "version": "0.0.0",
-  "private": true,
   "description": "臺灣法院、檢察署、仲裁機構、調解委員會、監獄、看守所的正式名稱、簡稱、地址與電話",
   "license": "MIT",
   "author": {
@@ -50,6 +49,11 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/commit-analyzer": "^13.0.1",
+    "@semantic-release/git": "^10.0.1",
+    "@semantic-release/npm": "^13.2.0",
+    "@semantic-release/release-notes-generator": "^14.1.1",
     "@types/jest": "^30.0.0",
     "@types/node": "^24.0.0",
     "@typescript-eslint/eslint-plugin": "^8.0.0",
@@ -60,6 +64,7 @@
     "jest": "^30.0.0",
     "prettier": "^3.2.5",
     "rimraf": "^6.0.0",
+    "semantic-release": "^25.0.9",
     "ts-jest": "^29.1.2",
     "tsup": "^8.0.2",
     "typescript": "6.0.3"
@@ -87,5 +92,17 @@
     "node": ">=22.0.0",
     "pnpm": ">=10"
   },
-  "packageManager": "pnpm@10.34.5"
+  "packageManager": "pnpm@10.34.5",
+  "release": {
+    "branches": [
+      "main"
+    ],
+    "plugins": [
+      "@semantic-release/commit-analyzer",
+      "@semantic-release/release-notes-generator",
+      "@semantic-release/changelog",
+      "@semantic-release/npm",
+      "@semantic-release/git"
+    ]
+  }
 }

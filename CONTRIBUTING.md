@@ -65,6 +65,7 @@ git 紀錄就是這份資料的履歷，所以：
 
 - PR 以 **rebase** 合併，不要 squash，否則逐筆紀錄會被壓成一筆。
 - 不改寫 `main` 上已有的紀錄。
+- 合併到 `main` 後會自動發佈到 npm：`fix` 發修訂版，`feat` 發次版本，`docs`、`chore` 不發佈。所以資料更正請用 `fix`。不要手動改 `version` 或 `CHANGELOG.md`。
 
 ## 想做更大的事
 

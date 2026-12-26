@@ -29,5 +29,5 @@ pnpm run build   # tsup，接著 scripts/check-tree-shaking.mjs
 - 監獄與看守所是和 `institutions` 分開的清單：它們是收容人的處所，不受理或處理案件。
 - 只匯入一個清單的人不能帶到其他清單：保留 `sideEffects: false`；模組載入時不做事，除非標了 `/* @__PURE__ */`；不壓縮。
 - 函式庫程式不使用 Node 或 DOM API（`tsconfig.json` 沒有 `types`）。
-- 擁有者決定前（`TODO.md` e），不加任何 release 或 publish 設定，並保留 `"private": true`。
+- 合併到 `main` 後由 semantic-release 自動發佈。不手動改 `version` 或 `CHANGELOG.md`，repo 裡不放 npm token。
 - commit 採用 Conventional Commits：類型用英文，說明用繁體中文。

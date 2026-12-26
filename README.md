@@ -30,8 +30,6 @@ git log -p -S "博愛路131號" -- src/data  # 追某個地址何時出現、何
 
 ## 安裝
 
-套件尚未發佈到 npm。
-
 ```bash
 npm install taiwan-legal-institutions
 ```
