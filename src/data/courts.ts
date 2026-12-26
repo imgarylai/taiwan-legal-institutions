@@ -705,4 +705,15 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "最高法院",
   },
+  {
+    name: "臺灣高等法院臺南分院",
+    aliases: ["臺南高分院", "南高分院"],
+    kind: "court",
+    level: 2,
+    address: "700201臺南市中西區中山路170號",
+    phone: "(06)228-3101",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "最高法院",
+  },
 ];
