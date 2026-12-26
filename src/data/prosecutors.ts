@@ -215,4 +215,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.kmc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "福建連江地方檢察署",
+    aliases: ["連檢", "連江地檢署", "連江地檢", "連江地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "連江縣南竿鄉復興村210號",
+    phone: "(0836)22823",
+    source: "https://www.ljc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
