@@ -62,4 +62,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣士林地方法院內湖簡易庭",
+    aliases: ["內湖簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "114020臺北市內湖區民權東路6段91號",
+    phone: "(02)2791-1521",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
