@@ -131,4 +131,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.ptp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署臺東監獄",
+    address: "950264臺東縣臺東市興安路二段642號",
+    phone: "(089)224711",
+    source: "https://www.ttp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
