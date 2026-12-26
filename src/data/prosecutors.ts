@@ -295,4 +295,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.thip.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "最高檢察署",
+    aliases: ["最高檢"],
+    kind: "prosecutors",
+    level: 3,
+    address: "100006臺北市中正區貴陽街一段235號",
+    phone: "(02)2316-7000",
+    source: "https://www.tps.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
