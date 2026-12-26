@@ -125,4 +125,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.tnc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣高雄地方檢察署",
+    aliases: ["雄檢", "高雄地檢署", "高雄地檢", "高雄地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "801763高雄市前金區河東路188號",
+    phone: "(07)2161468",
+    source: "https://www.ksc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
