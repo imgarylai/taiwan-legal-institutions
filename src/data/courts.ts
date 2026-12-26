@@ -175,4 +175,15 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣苗栗地方法院",
+    aliases: ["苗院", "苗栗地院", "苗栗地方法院"],
+    kind: "court",
+    level: 1,
+    address: "360012苗栗縣苗栗市中正路1149號",
+    phone: "(037)330-083",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "臺灣高等法院臺中分院",
+  },
 ];
