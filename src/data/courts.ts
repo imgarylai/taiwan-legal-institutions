@@ -279,4 +279,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣彰化地方法院員林簡易庭",
+    aliases: ["員林簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "510201彰化縣員林市員林大道2段1號",
+    phone: "(04)834-3171",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
