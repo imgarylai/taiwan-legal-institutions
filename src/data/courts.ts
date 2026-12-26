@@ -269,4 +269,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院臺中分院",
   },
+  {
+    name: "臺灣彰化地方法院彰化簡易庭",
+    aliases: ["彰化簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "508002彰化縣和美鎮東萊路275號",
+    phone: "(04)735-8170",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
