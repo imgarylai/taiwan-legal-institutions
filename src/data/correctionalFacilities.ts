@@ -180,4 +180,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.gip.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署金門監獄",
+    address: "金門縣金湖鎮復興路1-5號",
+    phone: "(082)332283",
+    source: "https://www.kmp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
