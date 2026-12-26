@@ -238,4 +238,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院臺中分院",
   },
+  {
+    name: "臺灣南投地方法院南投簡易庭",
+    aliases: ["南投簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "551008南投縣名間鄉彰南路356之7號",
+    phone: "(049)223-9550",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
