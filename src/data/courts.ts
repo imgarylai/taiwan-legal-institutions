@@ -299,4 +299,15 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣雲林地方法院",
+    aliases: ["雲院", "雲林地院", "雲林地方法院"],
+    kind: "court",
+    level: 1,
+    address: "632202雲林縣虎尾鎮明正路38號",
+    phone: "(05)633-6511",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "臺灣高等法院臺南分院",
+  },
 ];
