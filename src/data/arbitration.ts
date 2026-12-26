@@ -14,4 +14,13 @@ export const arbitration: readonly Institution[] = [
     source: "https://www.arbitration.org.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣仲裁協會",
+    aliases: [],
+    kind: "arbitration",
+    address: "110臺北市基隆路2段141、143號四樓",
+    phone: "(02)2738-1667",
+    source: "https://www.tcaa.org.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
