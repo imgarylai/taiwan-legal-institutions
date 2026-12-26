@@ -716,4 +716,15 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "最高法院",
   },
+  {
+    name: "臺灣高等法院高雄分院",
+    aliases: ["高雄高分院", "雄高分院"],
+    kind: "court",
+    level: 2,
+    address: "804614高雄市鼓山區明誠三路586號",
+    phone: "(07)552-3621",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "最高法院",
+  },
 ];
