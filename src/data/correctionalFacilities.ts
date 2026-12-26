@@ -215,4 +215,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.dcv.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署臺北看守所",
+    address: "236201新北市土城區立德路2號",
+    phone: "(02)2261-1711",
+    source: "https://www.tpd.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
