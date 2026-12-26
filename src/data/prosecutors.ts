@@ -25,4 +25,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.slc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣新北地方檢察署",
+    aliases: ["新北檢", "新北地檢署", "新北地檢", "新北地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "236203新北市土城區金城路二段249號",
+    phone: "(02)2261-6192",
+    source: "https://www.pcc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
