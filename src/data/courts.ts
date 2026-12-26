@@ -578,4 +578,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院",
   },
+  {
+    name: "臺灣宜蘭地方法院宜蘭簡易庭",
+    aliases: ["宜蘭簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "260011宜蘭縣宜蘭市縣政西路1號",
+    phone: "(03)925-2001",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
