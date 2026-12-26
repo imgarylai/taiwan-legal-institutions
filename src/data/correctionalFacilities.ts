@@ -138,4 +138,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.ttp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署花蓮監獄",
+    address: "973275花蓮縣吉安鄉干城村吉安路6段700號",
+    phone: "(03)8521141",
+    source: "https://www.hlp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
