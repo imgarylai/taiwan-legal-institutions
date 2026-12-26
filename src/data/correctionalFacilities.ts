@@ -18,4 +18,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.tpp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署桃園監獄",
+    address: "330032桃園市桃園區文中里8鄰延壽街158號",
+    phone: "(03)360-3612",
+    source: "https://www.typ.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
