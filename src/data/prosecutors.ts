@@ -105,4 +105,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.ulc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣嘉義地方檢察署",
+    aliases: ["嘉檢", "嘉義地檢署", "嘉義地檢", "嘉義地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "嘉義市東區林森東路286號",
+    phone: "(05)278-2601",
+    source: "https://www.cyc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
