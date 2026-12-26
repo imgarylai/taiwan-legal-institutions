@@ -23,4 +23,14 @@ export const arbitration: readonly Institution[] = [
     source: "https://www.tcaa.org.tw/",
     checkedOn: "2026-12-26",
   },
+  // The site lists this address as its second office; its first office is in 新北市中和區.
+  {
+    name: "中華工程仲裁協會",
+    aliases: [],
+    kind: "arbitration",
+    address: "105臺北市松山區南京東路四段25號8樓",
+    phone: "(02)8712-3368",
+    source: "https://www.cciaa.org.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
