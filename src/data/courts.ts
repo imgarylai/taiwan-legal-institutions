@@ -155,4 +155,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣新竹地方法院竹東簡易庭",
+    aliases: ["竹東簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "310005新竹縣竹東鎮中正路202號",
+    phone: "(03)594-3011",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
