@@ -474,4 +474,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣橋頭地方法院旗山簡易庭",
+    aliases: ["旗山簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "842046高雄市旗山區民生二街33號",
+    phone: "(07)6622045",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
