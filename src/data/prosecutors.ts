@@ -175,4 +175,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.hlc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣宜蘭地方檢察署",
+    aliases: ["宜檢", "宜蘭地檢署", "宜蘭地檢", "宜蘭地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "260011宜蘭市縣政西路3號",
+    phone: "(03)9253000",
+    source: "https://www.ilc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
