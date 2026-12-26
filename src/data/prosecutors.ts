@@ -35,4 +35,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.pcc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣桃園地方檢察署",
+    aliases: ["桃檢", "桃園地檢署", "桃園地檢", "桃園地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "330060桃園市桃園區正光路898號",
+    phone: "(03)216-0123",
+    source: "https://www.tyc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
