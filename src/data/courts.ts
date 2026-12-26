@@ -217,4 +217,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣臺中地方法院沙鹿簡易庭",
+    aliases: ["沙鹿簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "433107臺中市沙鹿區中山路689號",
+    phone: "(04)2623-6621",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
