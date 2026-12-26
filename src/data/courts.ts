@@ -340,4 +340,15 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣嘉義地方法院",
+    aliases: ["嘉院", "嘉義地院", "嘉義地方法院"],
+    kind: "court",
+    level: 1,
+    address: "600249嘉義市東區林森東路282號",
+    phone: "(05)278-3671",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "臺灣高等法院臺南分院",
+  },
 ];
