@@ -265,4 +265,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.ksh.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣高等檢察署花蓮檢察分署",
+    aliases: ["花蓮高分檢", "花高分檢"],
+    kind: "prosecutors",
+    level: 2,
+    address: "970020花蓮縣花蓮市民權路127號",
+    phone: "(03)8225112",
+    source: "https://www.hlh.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
