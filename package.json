@@ -1,0 +1,91 @@
+{
+  "name": "taiwan-legal-institutions",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Official names, short names and addresses of Taiwan's courts, prosecutors' offices, arbitration institutions, mediation committees, prisons and detention centres (臺灣法院、檢察署、仲裁機構、調解委員會、監獄、看守所)",
+  "license": "MIT",
+  "author": {
+    "name": "Gary Lai",
+    "url": "https://github.com/imgarylai"
+  },
+  "homepage": "https://github.com/imgarylai/taiwan-legal-institutions#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imgarylai/taiwan-legal-institutions.git"
+  },
+  "bugs": {
+    "url": "https://github.com/imgarylai/taiwan-legal-institutions/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.en.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup && node scripts/check-tree-shaking.mjs",
+    "clean": "rimraf dist coverage",
+    "dev": "tsup --watch",
+    "lint": "eslint .",
+    "prepack": "pnpm run build",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "type-check": "tsc --noEmit && tsc --noEmit -p tsconfig.test.json"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "esbuild": "^0.27.0",
+    "eslint": "^10.0.0",
+    "eslint-config-prettier": "^10.0.0",
+    "jest": "^30.0.0",
+    "prettier": "^3.2.5",
+    "rimraf": "^6.0.0",
+    "ts-jest": "^29.1.2",
+    "tsup": "^8.0.2",
+    "typescript": "6.0.3"
+  },
+  "keywords": [
+    "arbitration",
+    "court",
+    "detention-center",
+    "legal",
+    "mediation",
+    "prison",
+    "prosecutor",
+    "taiwan",
+    "仲裁",
+    "台灣",
+    "地檢署",
+    "檢察署",
+    "法院",
+    "監獄",
+    "看守所",
+    "調解委員會",
+    "臺灣"
+  ],
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=10"
+  },
+  "packageManager": "pnpm@10.34.5"
+}
