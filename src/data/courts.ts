@@ -289,4 +289,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣彰化地方法院北斗簡易庭",
+    aliases: ["北斗簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "522012彰化縣田尾鄉饒平村建平路2段91號",
+    phone: "(04)883-4331",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
