@@ -392,4 +392,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣臺南地方法院新市簡易庭",
+    aliases: ["新市簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "744004臺南市新市區富強路12號",
+    phone: "(06)599-8959",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
