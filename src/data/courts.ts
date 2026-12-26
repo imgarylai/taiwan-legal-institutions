@@ -620,4 +620,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院高雄分院",
   },
+  {
+    name: "臺灣澎湖地方法院馬公簡易庭",
+    aliases: ["馬公簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "880008澎湖縣馬公市西文里西文澳310號",
+    phone: "(06)921-6777",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
