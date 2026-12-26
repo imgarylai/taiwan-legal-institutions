@@ -185,4 +185,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.ilc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣基隆地方檢察署",
+    aliases: ["基檢", "基隆地檢署", "基隆地檢", "基隆地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "201206基隆市信義區東信路178號",
+    phone: "(02)2465-1171",
+    source: "https://www.klc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
