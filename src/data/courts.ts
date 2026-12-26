@@ -694,4 +694,15 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "最高法院",
   },
+  {
+    name: "臺灣高等法院臺中分院",
+    aliases: ["臺中高分院", "中高分院"],
+    kind: "court",
+    level: 2,
+    address: "402201臺中市南區五權南路99號",
+    phone: "(04)2260-0600",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "最高法院",
+  },
 ];
