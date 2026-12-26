@@ -46,4 +46,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.tcp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署臺中女子監獄",
+    address: "408288臺中市南屯區培德路9之3號",
+    phone: "(04)23840936",
+    source: "https://www.tcw.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
