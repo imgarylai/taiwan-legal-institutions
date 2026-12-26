@@ -320,4 +320,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣雲林地方法院北港簡易庭",
+    aliases: ["北港簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "651007雲林縣北港鎮文仁路471號",
+    phone: "(05)783-1546",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
