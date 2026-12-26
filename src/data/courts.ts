@@ -402,4 +402,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣臺南地方法院柳營簡易庭",
+    aliases: ["柳營簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "736212臺南市柳營區人和里義士路5段601號",
+    phone: "(06)622-5180",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
