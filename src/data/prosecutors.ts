@@ -85,4 +85,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.ntc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣彰化地方檢察署",
+    aliases: ["彰檢", "彰化地檢署", "彰化地檢", "彰化地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "510202彰化縣員林市員林大道二段100號",
+    phone: "(04)835-7274",
+    source: "https://www.chc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
