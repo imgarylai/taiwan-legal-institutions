@@ -67,4 +67,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.ulp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署雲林第二監獄",
+    address: "632206雲林縣虎尾鎮建國里建國四村5之18號",
+    phone: "(05)6362788",
+    source: "https://www.ulp2.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
