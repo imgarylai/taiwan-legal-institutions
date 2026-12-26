@@ -201,4 +201,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.wlp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署泰源監獄",
+    address: "959102臺東縣東河鄉北源村清溪32號",
+    phone: "(089)891743",
+    source: "https://www.tuv.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
