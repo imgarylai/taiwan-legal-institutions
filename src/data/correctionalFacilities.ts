@@ -166,4 +166,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.klp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署澎湖監獄",
+    address: "885005澎湖縣湖西鄉鼎灣村1之1號",
+    phone: "(06)921-1151",
+    source: "https://www.php.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
