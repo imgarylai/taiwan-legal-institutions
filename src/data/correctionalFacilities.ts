@@ -1,0 +1,14 @@
+import type { CorrectionalFacility } from "../types";
+
+// Which facilities: the prisons and detention centres in the list of its sites published by the
+// Agency of Corrections, Ministry of Justice (https://data.gov.tw/dataset/62719). Addresses and
+// main telephones: each facility's own home page, read from an Internet Archive copy because the
+// sites did not answer directly, of 2026 except where an entry says otherwise. Addresses are kept
+// as the page states them, with 臺, without spaces or brackets, and with 花蓮縣 added where the page
+// starts at 花蓮市.
+//
+// A list of their own and not a kind of `Institution`: they hold people and do not hear or handle
+// matters, so a lookup of where a matter goes never offers one.
+
+export const correctionalFacilities: readonly CorrectionalFacility[] = [
+];
