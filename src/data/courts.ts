@@ -779,4 +779,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "智慧財產及商業法院",
+    aliases: ["智財法院", "智商法院"],
+    kind: "court",
+    level: 2,
+    address: "220408新北市板橋區縣民大道2段7號3樓",
+    phone: "(02)2272-6696",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
