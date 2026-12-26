@@ -103,4 +103,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.mtp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署高雄監獄",
+    address: "831201高雄市大寮區仁德新村1號",
+    phone: "(07)788-2548",
+    source: "https://www.ksp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
