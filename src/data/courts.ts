@@ -433,4 +433,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣高雄地方法院鳳山簡易庭",
+    aliases: ["鳳山簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "830037高雄市鳳山區國泰路2段96號",
+    phone: "(07)743-2027",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
