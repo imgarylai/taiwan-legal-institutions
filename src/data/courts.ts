@@ -207,4 +207,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣臺中地方法院豐原簡易庭",
+    aliases: ["豐原簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "427212臺中市潭子區豐興路1段139號",
+    phone: "(04)2538-1698",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
