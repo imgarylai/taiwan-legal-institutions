@@ -361,4 +361,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣嘉義地方法院朴子簡易庭",
+    aliases: ["朴子簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "613016嘉義縣朴子市朴子三路2號",
+    phone: "(05)362-3527",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
