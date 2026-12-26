@@ -227,4 +227,15 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣南投地方法院",
+    aliases: ["投院", "南投地院", "南投地方法院"],
+    kind: "court",
+    level: 1,
+    address: "540240南投縣南投市中興路759號",
+    phone: "(049)224-2590",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "臺灣高等法院臺中分院",
+  },
 ];
