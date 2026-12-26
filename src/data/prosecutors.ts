@@ -145,4 +145,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.qtc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣屏東地方檢察署",
+    aliases: ["屏檢", "屏東地檢署", "屏東地檢", "屏東地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "900216屏東市棒球路11號",
+    phone: "(08)7535211",
+    source: "https://www.ptc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
