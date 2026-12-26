@@ -83,4 +83,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院",
   },
+  {
+    name: "臺灣新北地方法院板橋簡易庭",
+    aliases: ["板橋簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "220223新北市板橋區民生路1段30巷1號",
+    phone: "(02)2961-7322",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
