@@ -39,4 +39,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.scp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署臺中監獄",
+    address: "408287臺中市南屯區培德路9號",
+    phone: "(04)23891296",
+    source: "https://www.tcp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
