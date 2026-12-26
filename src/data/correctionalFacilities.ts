@@ -11,4 +11,11 @@ import type { CorrectionalFacility } from "../types";
 // matters, so a lookup of where a matter goes never offers one.
 
 export const correctionalFacilities: readonly CorrectionalFacility[] = [
+  {
+    name: "法務部矯正署臺北監獄",
+    address: "333221桃園市龜山區宏德新村2號",
+    phone: "(03)3191119",
+    source: "https://www.tpp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
