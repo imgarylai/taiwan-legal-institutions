@@ -152,4 +152,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.jcp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署宜蘭監獄",
+    address: "266006宜蘭縣三星鄉拱照村三星路三段365巷安農新邨1號",
+    phone: "(03)9894166",
+    source: "https://www.ilp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
