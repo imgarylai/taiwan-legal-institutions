@@ -292,4 +292,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.hld.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署基隆看守所",
+    address: "201003基隆市崇法街64號",
+    phone: "(02)24653240",
+    source: "https://www.kld.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
