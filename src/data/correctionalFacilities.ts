@@ -145,4 +145,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.hlp.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署自強外役監獄",
+    address: "976007花蓮縣光復鄉大全村建國路1段自強新村1號",
+    phone: "(03)8703914",
+    source: "https://www.jcp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
