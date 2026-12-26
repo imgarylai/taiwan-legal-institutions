@@ -103,4 +103,15 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣桃園地方法院",
+    aliases: ["桃院", "桃園地院", "桃園地方法院"],
+    kind: "court",
+    level: 1,
+    address: "330060桃園市桃園區正光路888號",
+    phone: "(03)339-6100",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "臺灣高等法院",
+  },
 ];
