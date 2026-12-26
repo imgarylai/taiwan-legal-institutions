@@ -495,4 +495,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院高雄分院",
   },
+  {
+    name: "臺灣屏東地方法院屏東簡易庭",
+    aliases: ["屏東簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "900202屏東縣屏東市合作街43號",
+    phone: "(08)755-1655",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
