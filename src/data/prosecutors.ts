@@ -15,4 +15,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.tpc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣士林地方檢察署",
+    aliases: ["士檢", "士林地檢署", "士林地檢", "士林地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "111035臺北市士林區士東路190號",
+    phone: "(02)28331911",
+    source: "https://www.slc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
