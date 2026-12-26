@@ -789,4 +789,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "最高法院",
+    aliases: ["最高院"],
+    kind: "court",
+    level: 3,
+    address: "100006臺北市中正區長沙街1段6號",
+    phone: "(02)2314-1160",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
