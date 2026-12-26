@@ -727,4 +727,15 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "最高法院",
   },
+  {
+    name: "臺灣高等法院花蓮分院",
+    aliases: ["花蓮高分院", "花高分院"],
+    kind: "court",
+    level: 2,
+    address: "970020花蓮縣花蓮市民權路127號",
+    phone: "(03)822-5116",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "最高法院",
+  },
 ];
