@@ -72,4 +72,15 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣新北地方法院",
+    aliases: ["新北院", "新北地院", "新北地方法院"],
+    kind: "court",
+    level: 1,
+    address: "236202新北市土城區金城路2段249號",
+    phone: "(02)2261-6714",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "臺灣高等法院",
+  },
 ];
