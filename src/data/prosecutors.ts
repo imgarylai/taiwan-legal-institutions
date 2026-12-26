@@ -165,4 +165,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.ttc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣花蓮地方檢察署",
+    aliases: ["花檢", "花蓮地檢署", "花蓮地檢", "花蓮地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "花蓮縣花蓮市府前路15號",
+    phone: "(03)822-6153",
+    source: "https://www.hlc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
