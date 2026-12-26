@@ -371,4 +371,15 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣臺南地方法院",
+    aliases: ["南院", "臺南地院", "臺南地方法院"],
+    kind: "court",
+    level: 1,
+    address: "708202臺南市安平區健康路3段308號",
+    phone: "(06)295-6566",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "臺灣高等法院臺南分院",
+  },
 ];
