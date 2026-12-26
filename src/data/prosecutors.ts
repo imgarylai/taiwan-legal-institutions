@@ -225,4 +225,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.ljc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣高等檢察署",
+    aliases: ["高檢署", "臺高檢"],
+    kind: "prosecutors",
+    level: 2,
+    address: "100203臺北市中正區重慶南路一段124號",
+    phone: "(02)2371-3261",
+    source: "https://www.tph.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
