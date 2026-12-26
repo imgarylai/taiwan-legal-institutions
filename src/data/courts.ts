@@ -330,4 +330,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣雲林地方法院斗六簡易庭",
+    aliases: ["斗六簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "640212雲林縣斗六市公明路41號",
+    phone: "(05)534-2433",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
