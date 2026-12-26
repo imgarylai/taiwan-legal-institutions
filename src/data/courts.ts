@@ -683,4 +683,15 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣高等法院",
+    aliases: ["高院", "臺高院"],
+    kind: "court",
+    level: 2,
+    address: "100205臺北市中正區博愛路127號",
+    phone: "(02)2371-3261",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "最高法院",
+  },
 ];
