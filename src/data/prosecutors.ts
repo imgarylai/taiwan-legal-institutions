@@ -205,4 +205,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.phc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "福建金門地方檢察署",
+    aliases: ["金檢", "金門地檢署", "金門地檢", "金門地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "893014金門縣金城鎮民權路178號",
+    phone: "(082)325090",
+    source: "https://www.kmc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
