@@ -505,4 +505,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣屏東地方法院潮州簡易庭",
+    aliases: ["潮州簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "920012屏東縣潮州鎮光春路300號",
+    phone: "(08)789-8201",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
