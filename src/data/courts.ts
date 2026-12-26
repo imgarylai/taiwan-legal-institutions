@@ -547,4 +547,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院花蓮分院",
   },
+  {
+    name: "臺灣花蓮地方法院花蓮簡易庭",
+    aliases: ["花蓮簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "970022花蓮縣花蓮市球崙一路286號",
+    phone: "(03)823-3422",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
