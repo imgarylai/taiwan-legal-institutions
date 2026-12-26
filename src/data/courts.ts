@@ -641,4 +641,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "福建高等法院金門分院",
   },
+  {
+    name: "福建金門地方法院金城簡易庭",
+    aliases: ["金城簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "893014金門縣金城鎮民權路178號",
+    phone: "(082)327361",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
