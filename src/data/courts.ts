@@ -738,4 +738,15 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "最高法院",
   },
+  {
+    name: "福建高等法院金門分院",
+    aliases: ["金門高分院", "金高分院"],
+    kind: "court",
+    level: 2,
+    address: "893014金門縣金城鎮民權路178號",
+    phone: "(082)321-564",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "最高法院",
+  },
 ];
