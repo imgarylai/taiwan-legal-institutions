@@ -229,4 +229,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.sld.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署新竹看守所",
+    address: "300192新竹市延平路一段110號",
+    phone: "(03)5222083",
+    source: "https://www.scd.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
