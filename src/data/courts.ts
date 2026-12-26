@@ -454,4 +454,14 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "臺灣高等法院高雄分院",
   },
+  {
+    name: "臺灣橋頭地方法院橋頭簡易庭",
+    aliases: ["橋頭簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "825203高雄市橋頭區經武路911號",
+    phone: "(07)6110030",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
