@@ -135,4 +135,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.ksc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣橋頭地方檢察署",
+    aliases: ["橋檢", "橋頭地檢署", "橋頭地檢", "橋頭地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "825606高雄市橋頭區經武路868號",
+    phone: "(07)6131765",
+    source: "https://www.qtc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
