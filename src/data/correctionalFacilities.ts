@@ -257,4 +257,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.chd.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署南投看守所",
+    address: "540229南投縣南投市嘉和1路1號",
+    phone: "(049)2241876",
+    source: "https://www.ntd.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
