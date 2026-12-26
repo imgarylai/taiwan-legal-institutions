@@ -155,4 +155,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.ptc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣臺東地方檢察署",
+    aliases: ["東檢", "臺東地檢署", "臺東地檢", "臺東地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "950231臺東市浙江路310號",
+    phone: "(089)310180",
+    source: "https://www.ttc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
