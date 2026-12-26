@@ -250,4 +250,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.tcd.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署彰化看守所",
+    address: "526008彰化縣二林鎮二溪路三段246號",
+    phone: "(04)8955151",
+    source: "https://www.chd.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
