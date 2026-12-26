@@ -95,4 +95,12 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.tn2p.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  // Read from an Internet Archive copy of 2025.
+  {
+    name: "法務部矯正署明德外役監獄",
+    address: "743001臺南市山上區玉峰里明德山莊1號",
+    phone: "(06)5783498",
+    source: "https://www.mtp.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
