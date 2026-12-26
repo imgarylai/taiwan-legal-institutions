@@ -25,4 +25,11 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.typ.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "法務部矯正署桃園女子監獄",
+    address: "325203桃園市龍潭區富林里中正路三林段617號",
+    phone: "(03)480-7959",
+    source: "https://www.tyw.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
