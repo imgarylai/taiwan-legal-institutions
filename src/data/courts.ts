@@ -651,4 +651,15 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "福建連江地方法院",
+    aliases: ["連院", "連江地院", "連江地方法院"],
+    kind: "court",
+    level: 1,
+    address: "209002連江縣南竿鄉復興村209號",
+    phone: "(0836)22477",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "福建高等法院金門分院",
+  },
 ];
