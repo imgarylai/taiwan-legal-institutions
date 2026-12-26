@@ -1,7 +1,6 @@
 /**
  * @packageDocumentation
- * Taiwan legal institutions: courts, prosecutors' offices, arbitration institutions, township
- * mediation committees, prisons and detention centres.
+ * 臺灣的法院、檢察署、仲裁機構、鄉鎮市區調解委員會、監獄與看守所。
  */
 
 export { correctionalFacilities } from "./data/correctionalFacilities";

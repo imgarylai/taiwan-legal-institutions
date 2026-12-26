@@ -1,27 +1,27 @@
-# Hand-over list
+# 待辦事項
 
-Do b before the package or the repository goes public.
+發佈套件前，先完成 b。
 
-## b. Read each address and telephone again at its live official source
+## b. 到官方網站現場重讀地址與電話
 
-On 2026-12-26 the addresses and telephones matched the pages listed in `DATA_SOURCES.md`, but most were read from Internet Archive copies, because the sites did not answer from that network. Start with the oldest: 中華不動產仲裁協會 (copy of 2024-04-15) and 明德外役監獄 (2025).
+2026-12-26 的地址與電話和 `DATA_SOURCES.md` 所列頁面比對相符，但多數讀的是 Internet Archive 存檔，因為那些網站從境外連不上（[issue #1](https://github.com/imgarylai/taiwan-legal-institutions/issues/1)）。先看最舊的：中華不動產仲裁協會（2024-04-15 的存檔）與明德外役監獄（2025 年）。
 
-**Done when:** every entry with an address has a new `checkedOn` after a read of the live official page, or is listed in the pull request as unreachable with what was tried; comments about old copies are removed for the entries that were read live; the READMEs' note about Internet Archive copies still says what is true; and `pnpm test` passes.
+**完成條件：** 每一筆有地址的資料，讀過官網現場頁面後更新 `checkedOn`，連不上的在 PR 列出並寫明試了什麼；已讀過現場頁面的資料移除舊存檔的註解；README 關於 Internet Archive 的說明仍然符合實情；`pnpm test` 通過。
 
-## c. Update check
+## c. 更新檢查
 
-A script that compares the data with the official pages, and a scheduled workflow that opens an issue about the differences. It never changes data and never opens a pull request with data changes. Only this workflow gets `issues: write`; the test workflow stays `contents: read`. A page that does not answer is reported as not checked, not as unchanged. The township list takes a county code (`ListTown1/A`); without one it answers with an empty list.
+寫一支比對資料與官方頁面的腳本，再用排程 workflow 把差異開成 issue。它不修改資料，也不開修改資料的 PR。只有這個 workflow 有 `issues: write`，測試 workflow 維持 `contents: read`。連不上的頁面要回報「未檢查」，不是「沒有變動」。鄉鎮市區清單要帶縣市代碼（`ListTown1/A`），不帶會回傳空清單。
 
-**Done when:** the script has tests on saved page samples for a changed address, a new entry, a missing entry and an unreachable page; a manual run of the workflow opens one issue for a planted difference, and a second run does not open a duplicate; and the run leaves `git status` clean.
+**完成條件：** 腳本有用儲存的頁面樣本做的測試，涵蓋地址變更、新增、缺少、連不上四種情況；手動執行 workflow 時，故意放入的差異會開出一個 issue，再跑一次不會重複開；執行後 `git status` 是乾淨的。
 
-## d. Second version, not now: case words and case numbers
+## d. 第二版（現在不做）：字別與案號
 
-Common case words (字別) and parsing of case numbers, only from official texts.
+常見字別與案號解析，只依官方文件。
 
-**Done when:** every case word cites the official text it comes from, with `source` and `checkedOn`; parsing has tests for accepted and rejected inputs; and an importer of the institutions alone does not get the case words (`scripts/check-tree-shaking.mjs`).
+**完成條件：** 每個字別都附出自的官方文件，有 `source` 與 `checkedOn`；解析有接受與拒絕的測試；只匯入機關清單的人不會帶到字別（`scripts/check-tree-shaking.mjs`）。
 
-## e. Release — the owner's decision, do not set up before it
+## e. 發佈：由擁有者決定，決定前不要設定
 
-semantic-release as in the owner's other packages, and npm trusted publishing. Until then `"private": true` in `package.json` keeps the package from being published by accident.
+比照擁有者其他套件使用 semantic-release，並用 npm trusted publishing。在那之前，`package.json` 的 `"private": true` 防止套件被誤發佈。
 
-**Done when:** the owner has decided to publish; b is done; `"private": true` is removed; the release workflow publishes through trusted publishing with no npm token in the repository; the "not published yet" line is gone from both READMEs; and `npm view taiwan-legal-institutions` shows the released version.
+**完成條件：** 擁有者決定要發佈；b 已完成；移除 `"private": true`；發佈 workflow 用 trusted publishing，repo 裡沒有 npm token；README 的「尚未發佈」那行移除；`npm view taiwan-legal-institutions` 看得到發佈的版本。

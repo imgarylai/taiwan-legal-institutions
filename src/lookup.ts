@@ -1,15 +1,15 @@
 import { institutions } from "./institutions";
 import type { Institution } from "./types";
 
-/** 台 and 臺 are one character to the people who type them. */
+/** 打字的人把「台」和「臺」當同一個字。 */
 export const foldTai = (text: string): string => text.replaceAll("台", "臺");
 
-/** One spelling for matching, never for display. An ambiguous alias stays ambiguous. */
+/** 比對用的統一寫法，不可用於顯示。指向多個機關的簡稱仍然指向多個。 */
 export function institutionKey(text: string): string {
   return foldTai(text.normalize("NFKC")).replace(/\s/gu, "").toLowerCase();
 }
 
-// Built at the first lookup: work at load time would keep the list in every bundle.
+// 第一次查詢時才建立：載入時就做事，會讓清單留在每一個打包結果裡。
 let index: ReadonlyMap<string, readonly Institution[]> | undefined;
 
 function buildIndex(): ReadonlyMap<string, readonly Institution[]> {
@@ -25,13 +25,13 @@ function buildIndex(): ReadonlyMap<string, readonly Institution[]> {
   return byKey;
 }
 
-/** The institutions that a whole official or short name means. Some short names mean more than one. */
+/** 完整的正式名稱或簡稱所指的機關。有些簡稱指向多個。 */
 export function findInstitutions(text: string): readonly Institution[] {
   index ??= buildIndex();
   return index.get(institutionKey(text)) ?? [];
 }
 
-/** The one institution that a name means. Other text, or a name of several, is nobody's. */
+/** 名稱唯一所指的機關。查無，或指向多個，都回傳 undefined。 */
 export function findInstitution(text: string): Institution | undefined {
   const found = findInstitutions(text);
   return found.length === 1 ? found[0] : undefined;

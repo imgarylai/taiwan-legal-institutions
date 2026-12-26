@@ -1,33 +1,33 @@
 # taiwan-legal-institutions
 
-Data and lookup functions for Taiwan's courts, prosecutors' offices, arbitration institutions, mediation committees, prisons and detention centres. No runtime dependencies, no framework, runs on servers and in browsers. Open work is in `TODO.md`, the terms of each source in `DATA_SOURCES.md`.
+臺灣的法院、檢察署、仲裁機構、調解委員會、監獄與看守所的資料與查詢函式。沒有執行期相依套件、不依賴框架，伺服器與瀏覽器都能用。使用者是臺灣人：文件、註解、測試名稱與 commit 訊息用繁體中文，程式識別字用英文。待辦在 `TODO.md`，各來源的使用條款在 `DATA_SOURCES.md`。
 
-## Commands
+## 指令
 
-pnpm, Node >= 22.
+pnpm，Node 22 以上。
 
 ```bash
 pnpm install
 pnpm run lint
 pnpm run type-check
 pnpm test
-pnpm run build   # tsup, then scripts/check-tree-shaking.mjs
+pnpm run build   # tsup，接著 scripts/check-tree-shaking.mjs
 ```
 
-## Structure
+## 結構
 
-- `src/data/` — the data, one literal entry each. `mediation.ts` derives the committees from `townships.ts`.
-- `src/institutions.ts` — `institutions`, the data files joined.
-- `src/lookup.ts` — `foldTai`, `institutionKey`, `findInstitutions`, `findInstitution`.
-- `src/types.ts`, `src/index.ts` — the types and the public API.
+- `src/data/`：資料，一筆一段可直接閱讀的內容。`mediation.ts` 由 `townships.ts` 推導調解委員會。
+- `src/institutions.ts`：`institutions`，把各資料檔接起來。
+- `src/lookup.ts`：`foldTai`、`institutionKey`、`findInstitutions`、`findInstitution`。
+- `src/types.ts`、`src/index.ts`：型別與公開 API。
 
-## Rules
+## 規則
 
-- Change a name, short name, address, telephone, source or date only after reading the official page. See `CONTRIBUTING.md`. Never fill one in from memory.
-- The git history is the record of the data: cite the official page and the date read in the commit message, and never rewrite `main`.
-- Data is written with 臺, never 台.
-- Prisons and detention centres stay a list apart from `institutions`: they hold people and do not hear or handle matters.
-- An importer of one list must not get the others: keep `sideEffects: false`, do no work at module load except behind `/* @__PURE__ */`, and do not minify.
-- No Node or DOM APIs in library code (`tsconfig.json` has no `types`).
-- No release or publish setup, and `"private": true` stays, until the owner decides (`TODO.md`, e).
-- Conventional commits, in English.
+- 名稱、簡稱、地址、電話、來源、日期，只有讀過官方頁面才能改（見 `CONTRIBUTING.md`），絕不憑記憶填寫。
+- git 紀錄就是資料的履歷：commit 訊息附官方頁面與讀取日期，不改寫 `main`。
+- 資料一律寫「臺」，不寫「台」。
+- 監獄與看守所是和 `institutions` 分開的清單：它們是收容人的處所，不受理或處理案件。
+- 只匯入一個清單的人不能帶到其他清單：保留 `sideEffects: false`；模組載入時不做事，除非標了 `/* @__PURE__ */`；不壓縮。
+- 函式庫程式不使用 Node 或 DOM API（`tsconfig.json` 沒有 `types`）。
+- 擁有者決定前（`TODO.md` e），不加任何 release 或 publish 設定，並保留 `"private": true`。
+- commit 採用 Conventional Commits：類型用英文，說明用繁體中文。

@@ -28,12 +28,12 @@ export default [
         project: ["./tsconfig.json", "./tsconfig.test.json"],
       },
       globals: {
-        // Add Node.js globals
+        // Node.js 全域變數
         console: true,
         process: true,
         __dirname: true,
         __filename: true,
-        // Add Jest globals
+        // Jest 全域變數
         jest: true,
         describe: true,
         it: true,

@@ -2,7 +2,7 @@
   "name": "taiwan-legal-institutions",
   "version": "0.0.0",
   "private": true,
-  "description": "Official names, short names, addresses and telephone numbers of Taiwan's courts, prosecutors' offices, arbitration institutions, mediation committees, prisons and detention centres (臺灣法院、檢察署、仲裁機構、調解委員會、監獄、看守所)",
+  "description": "臺灣法院、檢察署、仲裁機構、調解委員會、監獄、看守所的正式名稱、簡稱、地址與電話",
   "license": "MIT",
   "author": {
     "name": "Gary Lai",
@@ -35,8 +35,7 @@
   "files": [
     "dist",
     "src",
-    "DATA_SOURCES.md",
-    "README.en.md"
+    "DATA_SOURCES.md"
   ],
   "sideEffects": false,
   "scripts": {

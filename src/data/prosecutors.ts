@@ -1,8 +1,7 @@
 import type { Institution } from "../types";
 
-// Prosecutors' offices: official name from the Ministry of Justice, address and main telephone from
-// the office's own home page. A page that did not answer directly was read from an Internet Archive
-// copy of 2026.
+// 檢察署：正式名稱取自法務部，地址與總機取自各署官網首頁。官網無法直接連線的頁面，讀的是
+// 2026 年的 Internet Archive 存檔。
 
 export const prosecutors: readonly Institution[] = [
   {

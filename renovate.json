@@ -12,7 +12,7 @@
   },
   "packageRules": [
     {
-      "description": "Do not chase engines minimums or the pinned pnpm version",
+      "description": "不追 engines 最低版本與固定的 pnpm 版本",
       "matchDepTypes": ["engines", "packageManager"],
       "enabled": false
     },
@@ -23,7 +23,7 @@
       "schedule": ["every weekend"]
     },
     {
-      "description": "Security updates - immediate and auto-merge",
+      "description": "安全性更新：立即處理並自動合併",
       "matchDatasources": ["npm"],
       "matchUpdateTypes": ["patch"],
       "isVulnerabilityAlert": true,

@@ -1,18 +1,12 @@
-# Contributing
+# 參與貢獻
 
-## Correct an entry
+謝謝你願意幫忙。機關會搬家、改名、換電話，這份資料需要有人持續核對。
 
-1. Find the entry in `src/data/`: `courts.ts`, `prosecutors.ts`, `arbitration.ts`, `correctionalFacilities.ts`, or `townships.ts` for mediation committees.
-2. Change it. Copy names and addresses as the official page writes them, but with 臺 instead of 台. A `phone` is the main number only (no fax or extension), written `(area)number` with the page's digits and hyphens.
-3. Cite the official page: set `source` to it, and put the link in the commit message, where git keeps it (a pull request text is not part of the history). Use the authority's own page, not a third-party list. A new host needs a row in `DATA_SOURCES.md`.
-4. Move `checkedOn` of that entry, and of no other, to the day you read the page (`YYYY-MM-DD`).
-5. If the page was read from an Internet Archive copy, say so in a comment above the entry with the date of the copy. Remove such a comment once the live page has been read.
+不寫程式也可以幫忙：開一個 [issue](https://github.com/imgarylai/taiwan-legal-institutions/issues)，寫明哪一筆、哪個欄位、正確的內容，並附官方網頁連結。
 
-Mediation committees are not written by hand. Correct the county's row in `townships.ts` and move the date in that row: it becomes the `checkedOn` of the county's committees.
+## 開始
 
-If you rename a court that others name in `appealsTo`, change those too; the tests will tell you.
-
-## Check
+需要 Node 22 以上與 pnpm。
 
 ```bash
 pnpm install
@@ -22,14 +16,56 @@ pnpm test
 pnpm run build
 ```
 
-The tests hold the number of entries of each kind. If an institution was really opened or closed, change the count in `src/institutions.test.ts` and in both READMEs, and cite the official notice.
+## 資料在哪裡
 
-## Commits
+都在 `src/data/`，一筆資料就是一段可以直接閱讀、手動修改的內容。
 
-The git history is the record of the data, so make one correction per commit and never rewrite what is on `main`. Messages follow [Conventional Commits](https://www.conventionalcommits.org/):
+| 檔案                        | 內容                                 |
+| --------------------------- | ------------------------------------ |
+| `courts.ts`                 | 法院與簡易庭                         |
+| `prosecutors.ts`            | 檢察署                               |
+| `arbitration.ts`            | 仲裁協會                             |
+| `correctionalFacilities.ts` | 監獄與看守所                         |
+| `townships.ts`              | 鄉鎮市區清單，調解委員會由這裡推導   |
+| `mediation.ts`              | 推導調解委員會的規則，一般不需要修改 |
 
-```text
-fix(courts): correct the address of 臺灣臺北地方法院
+## 資料原則
 
-Read 2026-12-26: https://www.judicial.gov.tw/tw/np-1889-1.html
-```
+- **只依官方網頁。** 用機關自己的網站或政府開放資料，不用第三方整理的清單，也不憑記憶或推測填寫。
+- **用「臺」，不用「台」。** 名稱與地址照官方頁面的寫法，只把台改成臺。
+- **`phone` 只放總機或主要聯絡電話**，不放傳真和分機。寫成 `(區碼)號碼`，號碼中的連字號照官方頁面。
+
+## 修正一筆資料
+
+1. 在 `src/data/` 找到那一筆。
+2. 對照官方頁面修改。
+3. 有換來源網頁就更新 `source`。用到新的網站時，在 [DATA_SOURCES.md](DATA_SOURCES.md) 補上它的使用條款。
+4. 只把**這一筆**的 `checkedOn` 改成你讀官方頁面的日期（`YYYY-MM-DD`）。
+5. 如果讀的是 Internet Archive 存檔，在該筆上方用註解寫明存檔日期；之後讀過現場頁面，就把註解移除。
+
+調解委員會不是逐筆手寫的：修改 `townships.ts` 中該縣市那一列，並更新該列的日期，它就是該縣市各調解委員會的 `checkedOn`。
+
+法院改名時，其他筆的 `appealsTo` 如果指向它，也要一起改，測試會提醒你。
+
+機關真的新設或裁撤時，除了改資料，還要更新 `src/institutions.test.ts` 與兩份 README 裡的筆數，並附上官方公告。
+
+## Commit 與 Pull Request
+
+git 紀錄就是這份資料的履歷，所以：
+
+- **一筆資料一個 commit。**
+- **官方網頁連結與讀取日期寫在 commit 訊息裡。** 只寫在 PR 說明的內容，不會留在 git 紀錄中。
+- 訊息採用 [Conventional Commits](https://www.conventionalcommits.org/)：類型用英文（`fix`、`feat`、`docs`），說明用繁體中文並寫出機關正式名稱：
+
+  ```text
+  fix(courts): 更正臺灣臺北地方法院的地址
+
+  2026-12-26 讀取：https://www.judicial.gov.tw/tw/np-1889-1.html
+  ```
+
+- PR 以 **rebase** 合併，不要 squash，否則逐筆紀錄會被壓成一筆。
+- 不改寫 `main` 上已有的紀錄。
+
+## 想做更大的事
+
+待辦事項在 [TODO.md](TODO.md)，每一項都寫了完成條件。動手前先開 issue 說一聲，避免重工。

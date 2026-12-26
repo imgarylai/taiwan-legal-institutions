@@ -26,16 +26,16 @@ const isOfficialPage = (text: string): boolean => {
 
 const entries = [...institutions, ...correctionalFacilities];
 
-describe("every entry", () => {
-  test("has an official page as its source", () => {
+describe("每一筆資料", () => {
+  test("來源是官方網頁", () => {
     expect(entries.filter((item) => !isOfficialPage(item.source))).toEqual([]);
   });
 
-  test("has a real date", () => {
+  test("日期真實存在", () => {
     expect(entries.filter((item) => !isRealDate(item.checkedOn))).toEqual([]);
   });
 
-  test("writes each telephone as (area)number", () => {
+  test("電話寫成 (區碼)號碼", () => {
     const phones = entries.flatMap((item) =>
       item.phone === undefined ? [] : [item.phone],
     );
@@ -44,7 +44,7 @@ describe("every entry", () => {
     ).toEqual([]);
   });
 
-  test("has no empty address", () => {
+  test("沒有空白的地址", () => {
     expect(
       entries.filter(
         (item) => item.address !== undefined && !item.address.trim(),
@@ -54,7 +54,7 @@ describe("every entry", () => {
 });
 
 describe("institutions", () => {
-  test("lists each kind completely", () => {
+  test("各類筆數完整", () => {
     expect({
       court: count("court"),
       prosecutors: count("prosecutors"),
@@ -67,11 +67,11 @@ describe("institutions", () => {
     ).toHaveLength(41);
   });
 
-  test("has unique official names", () => {
+  test("正式名稱不重複", () => {
     expect(names.size).toBe(institutions.length);
   });
 
-  test("has a level for courts and prosecutors' offices only", () => {
+  test("只有法院與檢察署有審級", () => {
     for (const item of institutions) {
       if (item.kind === "court" || item.kind === "prosecutors") {
         expect([1, 2, 3]).toContain(item.level);
@@ -81,7 +81,7 @@ describe("institutions", () => {
     }
   });
 
-  test("has an address and a telephone for every institution but a mediation committee", () => {
+  test("除調解委員會外都有地址與電話", () => {
     for (const item of institutions) {
       if (item.kind === "mediation") {
         expect(item).not.toHaveProperty("address");
@@ -93,7 +93,7 @@ describe("institutions", () => {
     }
   });
 
-  test("writes 臺 only, and no short name is another's official name", () => {
+  test("只寫臺，簡稱不會是別人的正式名稱", () => {
     for (const item of institutions) {
       for (const text of [item.name, ...item.aliases])
         expect(text).not.toContain("台");
@@ -101,7 +101,7 @@ describe("institutions", () => {
     }
   });
 
-  test("appeals go to a court one level up", () => {
+  test("上訴到高一審級的法院", () => {
     for (const item of institutions.filter(
       (item) => item.appealsTo !== undefined,
     )) {
@@ -116,7 +116,7 @@ describe("institutions", () => {
 });
 
 describe("correctionalFacilities", () => {
-  test("lists 29 prisons and 12 detention centres, each once", () => {
+  test("29 座監獄與 12 個看守所，各列一次", () => {
     const facilityNames = correctionalFacilities.map(
       (facility) => facility.name,
     );
@@ -130,13 +130,13 @@ describe("correctionalFacilities", () => {
     ).toHaveLength(12);
   });
 
-  test("is apart from the institutions", () => {
+  test("與 institutions 分開", () => {
     expect(
       correctionalFacilities.filter((facility) => names.has(facility.name)),
     ).toEqual([]);
   });
 
-  test("writes each address in full, with 臺 and without spaces", () => {
+  test("地址完整，用臺且沒有空格", () => {
     for (const { address } of correctionalFacilities) {
       expect(address).toMatch(/^(\d{6})?[^\d台\s]{2}[縣市].+號$/u);
     }

@@ -7,7 +7,7 @@ export default defineConfig({
   splitting: false,
   sourcemap: true,
   clean: true,
-  // Minifying drops the /* @__PURE__ */ marks that let an importer of one list leave the others out.
+  // 壓縮會去掉 /* @__PURE__ */ 標記，使只匯入一個清單的人連其他清單一起帶走。
   minify: false,
   treeshake: true,
   outExtension({ format }) {

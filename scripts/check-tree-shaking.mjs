@@ -1,4 +1,4 @@
-// Bundles a tiny importer of the built package and fails if a list it never asked for came with it.
+// 打包一個只匯入單一項目的小程式，沒匯入的清單如果被帶進去就失敗。
 import { build } from "esbuild";
 import console from "node:console";
 import process from "node:process";
@@ -44,11 +44,11 @@ for (const { imports, keeps, drops } of cases) {
   const [output] = result.outputFiles;
   const missing = keeps.filter((text) => !output.text.includes(text));
   const extra = drops.filter((text) => output.text.includes(text));
-  console.log(`bundle of ${imports}: ${output.contents.byteLength} bytes`);
+  console.log(`只匯入 ${imports}：${output.contents.byteLength} bytes`);
   if (missing.length || extra.length) {
     failed = true;
     console.error(
-      `  missing: ${missing.join(", ") || "-"}; not shaken out: ${extra.join(", ") || "-"}`,
+      `  缺少：${missing.join("、") || "無"}；不該出現：${extra.join("、") || "無"}`,
     );
   }
 }

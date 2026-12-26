@@ -5,7 +5,7 @@
 [![CI](https://github.com/imgarylai/taiwan-legal-institutions/actions/workflows/test.yml/badge.svg)](https://github.com/imgarylai/taiwan-legal-institutions/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-[English](README.en.md)
+**資料有錯，或想幫忙核對？→ [一起來維護](#一起來維護)**
 
 ## 每一筆資料都查得到來歷
 
@@ -135,15 +135,16 @@ type CorrectionalFacility = {
 政府資料開放授權條款：https://data.gov.tw/license
 ```
 
-## 回報錯誤
+## 一起來維護
 
-請到 [GitHub Issues](https://github.com/imgarylai/taiwan-legal-institutions/issues) 提出，並附上：
+機關會搬家、改名、換電話，這份資料需要大家幫忙核對。**不寫程式也可以幫忙。**
 
-1. 哪一筆資料（正式名稱）與哪個欄位有誤
-2. 正確的內容
-3. 可查證的官方網頁連結
-
-想直接修正，請見 [CONTRIBUTING.md](CONTRIBUTING.md)。
+| 你可以做的事                                 | 怎麼做                                                                                                                |
+| -------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| 回報錯誤                                     | 開 [issue](https://github.com/imgarylai/taiwan-legal-institutions/issues)：哪一筆、哪個欄位、正確內容、官方網頁連結   |
+| 到官網核對地址與電話（**人在台灣特別需要**） | [issue #1](https://github.com/imgarylai/taiwan-legal-institutions/issues/1)：很多官網從境外連不上。只核對幾筆也很歡迎 |
+| 直接修正資料                                 | 改 `src/data/` 後送 PR，步驟見 [CONTRIBUTING.md](CONTRIBUTING.md)                                                     |
+| 做自動更新檢查等工具                         | 見 [TODO.md](TODO.md)                                                                                                 |
 
 ## 授權
 

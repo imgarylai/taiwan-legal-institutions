@@ -1,8 +1,7 @@
 import type { Institution } from "../types";
 
-// Arbitration institutions: the four that the Public Construction Commission lists, each with the
-// address and telephone on its own site. A page that did not answer directly was read from an
-// Internet Archive copy, of 2026 except where an entry says otherwise.
+// 仲裁機構：行政院公共工程委員會所列的四個，地址與電話取自各機構官網。官網無法直接連線的頁面，
+// 讀的是 Internet Archive 存檔；除該筆另有註明外，是 2026 年的存檔。
 
 export const arbitration: readonly Institution[] = [
   {
@@ -23,7 +22,7 @@ export const arbitration: readonly Institution[] = [
     source: "https://www.tcaa.org.tw/",
     checkedOn: "2026-12-26",
   },
-  // The site lists this address as its second office; its first office is in 新北市中和區.
+  // 官網將這個地址列為第二辦公室；第一辦公室在新北市中和區。
   {
     name: "中華工程仲裁協會",
     aliases: [],
@@ -33,7 +32,7 @@ export const arbitration: readonly Institution[] = [
     source: "https://www.cciaa.org.tw/",
     checkedOn: "2026-12-26",
   },
-  // The site did not answer and has no 2026 copy: address and telephone are from its copy of 2024-04-15.
+  // 官網無法連線，也沒有 2026 年的存檔：地址與電話取自 2024-04-15 的存檔。
   {
     name: "中華不動產仲裁協會",
     aliases: [],

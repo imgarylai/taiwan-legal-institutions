@@ -1,11 +1,10 @@
 import type { Institution } from "../types";
 
-// Courts and summary courts: official name, address and telephone from the Judicial Yuan page of
-// court information, updated 115-08-25; 憲法法庭 from its own site. A page that did not answer directly
-// was read from an Internet Archive copy of 2026.
+// 法院與簡易庭：正式名稱、地址與電話取自司法院的法院資訊頁（115-08-25 更新），憲法法庭取自其
+// 網站。官網無法直接連線的頁面，讀的是 2026 年的 Internet Archive 存檔。
 //
-// `appealsTo` is where an appeal from here usually goes, only where the court and its area leave
-// one answer. An appeal from a summary court stays in its district court, so it names no court.
+// `appealsTo` 是通常的上訴法院，只在由法院及其轄區即可確定唯一答案時填寫。簡易庭案件的上訴仍由
+// 所屬地方法院審理，因此不填。
 
 const courtPage = "https://www.judicial.gov.tw/tw/np-1889-1.html";
 

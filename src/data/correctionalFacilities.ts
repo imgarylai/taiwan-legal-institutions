@@ -1,14 +1,11 @@
 import type { CorrectionalFacility } from "../types";
 
-// Which facilities: the prisons and detention centres in the list of its sites published by the
-// Agency of Corrections, Ministry of Justice (https://data.gov.tw/dataset/62719). Addresses and
-// main telephones: each facility's own home page, read from an Internet Archive copy because the
-// sites did not answer directly, of 2026 except where an entry says otherwise. Addresses are kept
-// as the page states them, with 臺, without spaces or brackets, and with 花蓮縣 added where the page
-// starts at 花蓮市.
+// 收錄範圍：法務部矯正署機關清單（https://data.gov.tw/dataset/62719）中的監獄與看守所。地址與
+// 總機取自各機關官網首頁；官網無法直接連線，讀的是 Internet Archive 存檔，除該筆另有註明外是
+// 2026 年的存檔。地址照官網寫法，使用臺、去除空格與括號；官網從花蓮市寫起的，補上花蓮縣。
 //
-// A list of their own and not a kind of `Institution`: they hold people and do not hear or handle
-// matters, so a lookup of where a matter goes never offers one.
+// 監獄與看守所獨立成一個清單，不是 `Institution` 的一種：它們是收容人的處所，不受理或處理案件，
+// 因此查詢受理機關時不會出現。
 
 export const correctionalFacilities: readonly CorrectionalFacility[] = [
   {
@@ -95,7 +92,7 @@ export const correctionalFacilities: readonly CorrectionalFacility[] = [
     source: "https://www.tn2p.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
-  // Read from an Internet Archive copy of 2025.
+  // 讀的是 2025 年的 Internet Archive 存檔。
   {
     name: "法務部矯正署明德外役監獄",
     address: "743001臺南市山上區玉峰里明德山莊1號",
