@@ -557,4 +557,14 @@ export const courts: readonly Institution[] = [
     source: courtPage,
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣花蓮地方法院玉里簡易庭",
+    aliases: ["玉里簡易庭"],
+    kind: "court",
+    level: 1,
+    address: "981001花蓮縣玉里鎮莊敬路69號",
+    phone: "(03)888-0480",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+  },
 ];
