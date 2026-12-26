@@ -662,4 +662,15 @@ export const courts: readonly Institution[] = [
     checkedOn: "2026-12-26",
     appealsTo: "福建高等法院金門分院",
   },
+  {
+    name: "臺灣高雄少年及家事法院",
+    aliases: ["高少家法院", "高少家"],
+    kind: "court",
+    level: 1,
+    address: "811513高雄市楠梓區興楠路182號",
+    phone: "(07)357-3511",
+    source: courtPage,
+    checkedOn: "2026-12-26",
+    appealsTo: "臺灣高等法院高雄分院",
+  },
 ];
