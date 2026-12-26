@@ -75,4 +75,14 @@ export const prosecutors: readonly Institution[] = [
     source: "https://www.tcc.moj.gov.tw/",
     checkedOn: "2026-12-26",
   },
+  {
+    name: "臺灣南投地方檢察署",
+    aliases: ["投檢", "南投地檢署", "南投地檢", "南投地方檢察署"],
+    kind: "prosecutors",
+    level: 1,
+    address: "540226南投縣南投市中興路757號",
+    phone: "(049)2242602",
+    source: "https://www.ntc.moj.gov.tw/",
+    checkedOn: "2026-12-26",
+  },
 ];
