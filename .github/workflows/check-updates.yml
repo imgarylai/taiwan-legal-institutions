@@ -1,0 +1,66 @@
+name: Check updates
+
+# 每月比對資料與官方頁面，差異寫進一個 issue。不修改資料。
+on:
+  schedule:
+    - cron: "43 2 2 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: check-updates
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check updates
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "24.x"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build
+        run: pnpm run build
+
+      - name: Compare with the official pages
+        id: compare
+        run: node scripts/check-updates.mjs "$RUNNER_TEMP/report.md"
+
+      - name: Write the summary
+        if: always()
+        run: if [ -f "$RUNNER_TEMP/report.md" ]; then cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Confirm that no file changed
+        run: test -z "$(git status --porcelain)"
+
+      # 已有開著的 issue 就更新內容，不重複開。
+      - name: Open or update the issue
+        if: steps.compare.outputs.differences == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh label create data-check --description "資料與官方頁面不一致" --color FBCA04 --force
+          number=$(gh issue list --label data-check --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file "$RUNNER_TEMP/report.md"
+          else
+            gh issue create --title "資料與官方頁面不一致" --label data-check --body-file "$RUNNER_TEMP/report.md"
+          fi

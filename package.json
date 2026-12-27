@@ -39,11 +39,12 @@
   "sideEffects": false,
   "scripts": {
     "build": "tsup && node scripts/check-tree-shaking.mjs",
+    "check-updates": "pnpm run build && node scripts/check-updates.mjs",
     "clean": "rimraf dist coverage",
     "dev": "tsup --watch",
     "lint": "eslint .",
     "prepack": "pnpm run build",
-    "test": "jest",
+    "test": "jest && node --test scripts/compare.test.mjs",
     "test:coverage": "jest --coverage",
     "type-check": "tsc --noEmit && tsc --noEmit -p tsconfig.test.json"
   },

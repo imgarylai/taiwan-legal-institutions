@@ -12,6 +12,7 @@ pnpm run lint
 pnpm run type-check
 pnpm test
 pnpm run build   # tsup，接著 scripts/check-tree-shaking.mjs
+pnpm run check-updates   # 建置後比對資料與官方頁面，只回報、不改資料
 ```
 
 ## 結構
@@ -20,6 +21,7 @@ pnpm run build   # tsup，接著 scripts/check-tree-shaking.mjs
 - `src/institutions.ts`：`institutions`，把各資料檔接起來。
 - `src/lookup.ts`：`foldTai`、`institutionKey`、`findInstitutions`、`findInstitution`。
 - `src/types.ts`、`src/index.ts`：型別與公開 API。
+- `scripts/compare.mjs`：比對資料與官方頁面的純函式；`scripts/check-updates.mjs` 負責下載與輸出，`check-updates.yml` 每月執行並把差異寫進一個 issue。
 
 ## 規則
 
