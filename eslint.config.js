@@ -56,5 +56,11 @@ export default [
       "no-console": ["warn", { allow: ["warn", "error"] }],
     },
   },
+  {
+    files: ["scripts/**/*.mjs"],
+    languageOptions: {
+      globals: { console: true, process: true, fetch: true, URL: true },
+    },
+  },
   eslintConfigPrettier,
 ];

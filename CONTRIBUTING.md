@@ -35,6 +35,16 @@ pnpm run build
 - **用「臺」，不用「台」。** 名稱與地址照官方頁面的寫法，只把台改成臺。
 - **`phone` 只放總機或主要聯絡電話**，不放傳真和分機。寫成 `(區碼)號碼`，號碼中的連字號照官方頁面。
 
+## 找出過時的資料
+
+```bash
+pnpm run check-updates
+```
+
+它會下載官方頁面並列出對不上的資料，不會修改任何檔案。GitHub Actions 每月也會執行一次，把差異寫進 `data-check` 標籤的 issue。
+
+很多官網從臺灣以外連不上，會列為「未檢查」，那**不代表沒有變動**。**在臺灣執行最有用**，請把結果貼到 [issue #1](https://github.com/imgarylai/taiwan-legal-institutions/issues/1)。程式比對不能取代閱讀：更新 `checkedOn` 之前，仍要自己讀過頁面。
+
 ## 修正一筆資料
 
 1. 在 `src/data/` 找到那一筆。
